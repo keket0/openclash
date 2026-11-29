@@ -8,3 +8,7 @@ payload:
   - DOMAIN-SUFFIX,xsayang.fun
   - DOMAIN-SUFFIX,jdshipin.com
   - DOMAIN-SUFFIX,tv123.vvvv.ee
+  # hanime1 v2.6.1（Rex 模块，作者廿二日）— 2026-11-22 添加
+  - DOMAIN-SUFFIX,hanime1.me
+  - DOMAIN-SUFFIX,hembed.com
+  - DOMAIN-SUFFIX,iili.io
