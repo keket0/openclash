@@ -13,6 +13,7 @@ payload:
   - DOMAIN-SUFFIX,605579.xyz
   - DOMAIN-SUFFIX,wchenhong.cn
   - DOMAIN-SUFFIX,v2pan.com           # 盘搜站（CF拦截需直连）
+  - DOMAIN-SUFFIX,taotu.ink           # FlixPilot（fp.taotu.ink）签到/商城直连
 
   # --- linux站 ----
   
